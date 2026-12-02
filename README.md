@@ -1,1 +1,21 @@
 # nura-releases
+
+Binários oficiais do **Nura** — o app de nutrição, treino e hidratação com IA.
+Código-fonte é privado; este repositório publica apenas os APKs assinados.
+
+O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
+(lê `releases/latest` deste repositório).
+
+## Versões
+
+| Versão | Build | Download | Destaques |
+| --- | --- | --- | --- |
+| v1.2.0 | 4 | [nura-v1.2.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.0/nura-v1.2.0.apk) | Água adaptativa (treino/comida/passos), estado calórico no card, widget assistente com voz, chat Assistente, IA ~4x mais rápida, novo ícone |
+| v1.1.1 | 3 | [nura-v1.1.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.1.1/nura-v1.1.1.apk) | Busca de alimento por IA e foto de rótulo, voz consistente com banco local, detalhe completo de alimento, busca inteligente |
+| v1.1.0 | 2 | [nura-v1.1.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.1.0/nura-v1.1.0.apk) | Primeira versão pública com IA DeepSeek, TACO, scanner e diário |
+
+## Instalação
+
+1. Baixe o APK da versão mais recente.
+2. Abra o arquivo e permita "instalar de fontes desconhecidas" se o Android pedir.
+3. Instale por cima da versão anterior — seus dados locais são preservados.
