@@ -6,17 +6,18 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: **v1.2.2** (build 6).
+> Última versão: **v1.2.3** (build 7).
 
 ## Versões
 
 | Versão | Build | Download | Destaques |
 | --- | --- | --- | --- |
+| v1.2.3 | 7 | [nura-v1.2.3.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.3/nura-v1.2.3.apk) | Áudio no stream de mídia, widget com ação única (Enviar) + status + Reescutar + mute, chat persistente com voz inline, tela de voz simplificada |
 | v1.2.2 | 6 | [nura-v1.2.2.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.2/nura-v1.2.2.apk) | Voz Cartesia (3 vozes + emoção), cota de API 40/min e 500/dia, refeição do widget aparece na hora, chat sem caracteres quebrados, widget 3x1, novo ícone com gradiente |
 | v1.2.1 | 5 | [nura-v1.2.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.1/nura-v1.2.1.apk) | Correções: marca do catálogo, limites do proxy de IA, profundidade honesta, testes automatizados |
 | v1.2.0 | 4 | [nura-v1.2.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.0/nura-v1.2.0.apk) | Água adaptativa (treino/comida/passos), estado calórico no card, widget assistente com voz, chat Assistente, IA ~4x mais rápida, novo ícone |
 | v1.1.1 | 3 | [nura-v1.1.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.1.1/nura-v1.1.1.apk) | Busca de alimento por IA e foto de rótulo, voz consistente com banco local, detalhe completo de alimento, busca inteligente |
-| v1.1.0 | 2 | [nura-v1.1.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.1.0/nura-v1.1.0.apk) | Primeira versão pública com IA DeepSeek, TACO, scanner e diário |
+| v1.1.0 | 2 | [nura-v1.1.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.1.0/nura-v1.1.0.apk) | Primeira versão pública com IA, TACO, scanner e diário |
 
 ## Instalação
 
