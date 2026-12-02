@@ -10,6 +10,7 @@ O app verifica atualizações automaticamente em **Mais → Verificar atualizaç
 
 | Versão | Build | Download | Destaques |
 | --- | --- | --- | --- |
+| v1.2.1 | 5 | [nura-v1.2.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.1/nura-v1.2.1.apk) | Correções: marca do catálogo, limites do proxy de IA, profundidade honesta, testes automatizados |
 | v1.2.0 | 4 | [nura-v1.2.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.0/nura-v1.2.0.apk) | Água adaptativa (treino/comida/passos), estado calórico no card, widget assistente com voz, chat Assistente, IA ~4x mais rápida, novo ícone |
 | v1.1.1 | 3 | [nura-v1.1.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.1.1/nura-v1.1.1.apk) | Busca de alimento por IA e foto de rótulo, voz consistente com banco local, detalhe completo de alimento, busca inteligente |
 | v1.1.0 | 2 | [nura-v1.1.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.1.0/nura-v1.1.0.apk) | Primeira versão pública com IA DeepSeek, TACO, scanner e diário |
