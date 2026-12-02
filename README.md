@@ -6,12 +6,13 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: **v1.2.4** (build 8).
+> Última versão: **v1.2.5** (build 9).
 
 ## Versões
 
 | Versão | Build | Download | Destaques |
 | --- | --- | --- | --- |
+| v1.2.5 | 9 | [nura-v1.2.5.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.5/nura-v1.2.5.apk) | Vozes Panam e Judy (5 opções), lista de vozes rolável, escolha aplicada ao chat e ao widget |
 | v1.2.4 | 8 | [nura-v1.2.4.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.4/nura-v1.2.4.apk) | Samsung Health / Google Fit contínuos sem duplicar, atividade do dia como contador único, assistente e widget estáveis |
 | v1.2.3 | 7 | [nura-v1.2.3.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.3/nura-v1.2.3.apk) | Áudio no stream de mídia, widget com ação única (Enviar) + status + Reescutar + mute, chat persistente com voz inline, tela de voz simplificada |
 | v1.2.2 | 6 | [nura-v1.2.2.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.2/nura-v1.2.2.apk) | Voz Cartesia (3 vozes + emoção), cota de API 40/min e 500/dia, refeição do widget aparece na hora, chat sem caracteres quebrados, widget 3x1, novo ícone com gradiente |
