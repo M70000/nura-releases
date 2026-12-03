@@ -6,12 +6,13 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: **v1.3.0** (build 14).
+> Última versão: **v1.3.1** (build 15).
 
 ## Versões
 
 | Versão | Build | Download | Destaques |
 | --- | --- | --- | --- |
+| v1.3.1 | 15 | [nura-v1.3.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.3.1/nura-v1.3.1.apk) | Corrige o crash do widget (view nula do botão removido), resposta visível e card compacto, voz Cartesia no modo automático, testado no S25 FE |
 | v1.3.0 | 14 | [nura-v1.3.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.3.0/nura-v1.3.0.apk) | Widget decide pela IA antes de gravar (sem parser local), voz Cartesia de volta no widget, diagnóstico do widget no app com log passo a passo, proxy alinhado ao MCP do DeepSeek |
 | v1.2.9 | 13 | [nura-v1.2.9.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.9/nura-v1.2.9.apk) | Widget grava no diário antes da IA e nunca fecha ao enviar, voz automática via TTS do sistema, log de crash e chat sem bolhas duplicadas |
 | v1.2.8 | 12 | [nura-v1.2.8.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.8/nura-v1.2.8.apk) | Widget não fecha mais ao enviar (registra, mostra status e notifica), diagnóstico local do widget, erros do chat específicos e arrastar alimentos entre refeições |
