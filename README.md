@@ -6,12 +6,13 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: **v1.2.8** (build 12).
+> Última versão: **v1.2.9** (build 13).
 
 ## Versões
 
 | Versão | Build | Download | Destaques |
 | --- | --- | --- | --- |
+| v1.2.9 | 13 | [nura-v1.2.9.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.9/nura-v1.2.9.apk) | Widget grava no diário antes da IA e nunca fecha ao enviar, voz automática via TTS do sistema, log de crash e chat sem bolhas duplicadas |
 | v1.2.8 | 12 | [nura-v1.2.8.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.8/nura-v1.2.8.apk) | Widget não fecha mais ao enviar (registra, mostra status e notifica), diagnóstico local do widget, erros do chat específicos e arrastar alimentos entre refeições |
 | v1.2.7 | 11 | [nura-v1.2.7.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.7/nura-v1.2.7.apk) | Sem limite de tokens no DeepSeek, corrige "Não consegui responder", seletor de vozes arrastável e widget com áudio protegido |
 | v1.2.6 | 10 | [nura-v1.2.6.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.6/nura-v1.2.6.apk) | Sync do Health Connect só ao abrir o app, corrige áudio picotado e fechamentos, widget com aviso de erro |
