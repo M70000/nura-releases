@@ -6,12 +6,13 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: **v1.2.6** (build 10).
+> Última versão: **v1.2.7** (build 11).
 
 ## Versões
 
 | Versão | Build | Download | Destaques |
 | --- | --- | --- | --- |
+| v1.2.7 | 11 | [nura-v1.2.7.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.7/nura-v1.2.7.apk) | Sem limite de tokens no DeepSeek, corrige "Não consegui responder", seletor de vozes arrastável e widget com áudio protegido |
 | v1.2.6 | 10 | [nura-v1.2.6.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.6/nura-v1.2.6.apk) | Sync do Health Connect só ao abrir o app, corrige áudio picotado e fechamentos, widget com aviso de erro |
 | v1.2.5 | 9 | [nura-v1.2.5.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.5/nura-v1.2.5.apk) | Vozes Panam e Judy (5 opções), lista de vozes rolável, escolha aplicada ao chat e ao widget |
 | v1.2.4 | 8 | [nura-v1.2.4.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.4/nura-v1.2.4.apk) | Samsung Health / Google Fit contínuos sem duplicar, atividade do dia como contador único, assistente e widget estáveis |
