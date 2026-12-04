@@ -6,7 +6,7 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: v1.6.0 (build 24)
+> Última versão: **v1.6.2 (build 26)** — 04/12/2026
 
 ## Versões
 
