@@ -6,7 +6,7 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: **v1.5.2** (build 23).
+> Última versão: v1.6.0 (build 24)
 
 ## Versões
 
@@ -35,3 +35,4 @@ O app verifica atualizações automaticamente em **Mais → Verificar atualizaç
 1. Baixe o APK da versão mais recente.
 2. Abra o arquivo e permita "instalar de fontes desconhecidas" se o Android pedir.
 3. Instale por cima da versão anterior — seus dados locais são preservados.
+| v1.6.0 | 24 | 2026-12-04 | [nura-v1.6.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.6.0/nura-v1.6.0.apk) | Galera social completa, painel do dev e dieta visual |
