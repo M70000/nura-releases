@@ -36,3 +36,4 @@ O app verifica atualizações automaticamente em **Mais → Verificar atualizaç
 2. Abra o arquivo e permita "instalar de fontes desconhecidas" se o Android pedir.
 3. Instale por cima da versão anterior — seus dados locais são preservados.
 | v1.6.0 | 24 | 2026-12-04 | [nura-v1.6.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.6.0/nura-v1.6.0.apk) | Galera social completa, painel do dev e dieta visual |
+| **v1.6.1** | 25 | 120.924.740 B | 04/12/2026 | Painel do desenvolvedor sigiloso (so via URL /dev no webapp) |
