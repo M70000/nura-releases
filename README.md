@@ -6,12 +6,14 @@ Código-fonte é privado; este repositório publica apenas os APKs assinados.
 O app verifica atualizações automaticamente em **Mais → Verificar atualizações**
 (lê `releases/latest` deste repositório).
 
-> Última versão: **v1.3.1** (build 15).
+> Última versão: **v1.4.1** (build 19).
 
 ## Versões
 
 | Versão | Build | Download | Destaques |
 | --- | --- | --- | --- |
+| v1.4.1 | 19 | [nura-v1.4.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.4.1/nura-v1.4.1.apk) | Corrige a duração do desafio (7 dias = 7 dias) e a criação de identidade na web, limpeza dos dados de teste do Galera |
+| v1.4.0 | 18 | [nura-v1.4.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.4.0/nura-v1.4.0.apk) | Galera: desafios com amigos em uma página única (ranking, +1 ponto, fotos, chat, código de amigo), importação de plano alimentar (texto/foto), web app atualizado |
 | v1.3.1 | 15 | [nura-v1.3.1.apk](https://github.com/M70000/nura-releases/releases/download/v1.3.1/nura-v1.3.1.apk) | Corrige o crash do widget (view nula do botão removido), resposta visível e card compacto, voz Cartesia no modo automático, testado no S25 FE |
 | v1.3.0 | 14 | [nura-v1.3.0.apk](https://github.com/M70000/nura-releases/releases/download/v1.3.0/nura-v1.3.0.apk) | Widget decide pela IA antes de gravar (sem parser local), voz Cartesia de volta no widget, diagnóstico do widget no app com log passo a passo, proxy alinhado ao MCP do DeepSeek |
 | v1.2.9 | 13 | [nura-v1.2.9.apk](https://github.com/M70000/nura-releases/releases/download/v1.2.9/nura-v1.2.9.apk) | Widget grava no diário antes da IA e nunca fecha ao enviar, voz automática via TTS do sistema, log de crash e chat sem bolhas duplicadas |
